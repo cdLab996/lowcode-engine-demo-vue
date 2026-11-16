@@ -1,3 +1,9 @@
+<!-- moved-to-lowcode-engine-vue -->
+> [!IMPORTANT]
+> **This repository is archived.** It moved to [wuchendi/lowcode-engine-vue](https://github.com/wuchendi/lowcode-engine-vue).
+> The demo designer is now one designer for Vue 3 and Vue 2.7: https://lowcode-vue.pages.dev/ (`?vue=2` for Vue 2.7), source in `apps/designer`.
+> Designer: https://lowcode-vue.pages.dev/ · [Migration guide](https://github.com/wuchendi/lowcode-engine-vue/blob/main/docs/migration.md) · [Usage guide (Chinese)](https://wcd.pages.dev/posts/lowcode-engine-vue-guide/)
+
 # 🚀 Lowcode Engine Vue Demo
 
 > This is a Lowcode Engine demo based on Vue. You can experience the following versions online:
